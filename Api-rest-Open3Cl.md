@@ -35,7 +35,9 @@ Délai maximal | 300 s par appel
 <li><strong>Ne relancez pas en boucle un DPE en erreur <code>400</code></strong> : le même DPE donnera la même erreur.</li>
 <li><strong>Pour des volumes importants</strong> (traitement de corpus, appels en masse), prévenez-nous à <a href="mailto:contact@redfroggy.fr">contact@redfroggy.fr</a> avant de lancer le traitement.</li>
 <li><strong>Pour calculer sans réseau ou intégrer le moteur dans votre application</strong>, utilisez directement le paquet npm <a href="https://www.npmjs.com/package/@open3cl/engine">@open3cl/engine</a> (voir le <a href="https://github.com/Open3CL/engine#readme">README</a>).</li>
-</ul></body></html># API REST Open3CL
+</ul></body></html>
+
+# API REST Open3CL
 
 RedFroggy héberge le moteur Open3CL sous forme d'API REST. Vous envoyez un DPE, l'API le recalcule et vous le renvoie complété des résultats : consommations, émissions, étiquettes.
 
