@@ -83,22 +83,6 @@ Le format de la requête est déterminé par l'en-tête `Content-Type` :
 
 Le corps n'est pas validé contre un schéma : un DPE incomplet ou incohérent est rejeté par le moteur avec une erreur `400` (voir [[Erreurs](https://claude.ai/chat/3f42461c-57ca-42f3-affe-3edbeb1ee17a#erreurs)](#erreurs)).
 
-## Lire le résultat
-
-L'API renvoie le DPE reçu, complété des valeurs calculées par Open3CL. Les résultats principaux se trouvent dans `logement.sortie` :
-
-| Champ | Description |
-| :-- | :-- |
-| `ep_conso.classe_bilan_dpe` | Étiquette énergie (A à G) |
-| `ep_conso.ep_conso_5_usages_m2` | Consommation d'énergie primaire, en kWhEP/m²/an |
-| `emission_ges.classe_emission_ges` | Étiquette climat (A à G) |
-| `emission_ges.emission_ges_5_usages_m2` | Émissions de gaz à effet de serre, en kgCO₂/m²/an |
-| `ef_conso.conso_5_usages_m2` | Consommation d'énergie finale, en kWhEF/m²/an |
-| `deperdition`, `apport_et_besoin`, `cout`… | Détail des déperditions, besoins, coûts, etc. |
-
-Depuis le 1er janvier 2026, l'énergie primaire de l'électricité est calculée avec un coefficient de **1,9** (contre 2,3 auparavant). Les valeurs avec l'ancien coefficient restent disponibles pour comparer avec un DPE établi avant 2026 : `ep_conso.coeff_2_3_classe_bilan_dpe`, `coeff_2_3_ep_conso_5_usages`, `coeff_2_3_ep_conso_5_usages_m2`.
-
-Les résultats intermédiaires de chaque composant (paroi, baie, générateur…) sont dans les blocs `donnee_intermediaire`.
 
 ## Exemples de code
 
